@@ -1,0 +1,118 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* GLOBAL RESETS & STYLES */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: 'Inter', sans-serif; background-color: #050505; color: #f3f4f6; }
+
+/* NEON UI COMPONENTS */
+.neon-cyan-glow {
+    color: #fff;
+    text-shadow: 0 0 10px rgba(0, 255, 255, 0.8), 
+                 0 0 20px rgba(0, 255, 255, 0.4), 
+                 0 0 30px rgba(0, 255, 255, 0.2);
+}
+.neon-purple-glow {
+    color: #fff;
+    text-shadow: 0 0 10px rgba(188, 19, 254, 0.8), 
+                 0 0 20px rgba(188, 19, 254, 0.4), 
+                 0 0 30px rgba(188, 19, 254, 0.2);
+}
+
+/* CONTACT SECTION STYLES */
+.contact-container {
+    background: linear-gradient(to bottom right, rgba(255,255,255,0.05), #000);
+    border: 1px solid rgba(255,255,255,0.1);
+}
+.contact-form-box {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 2rem;
+    padding: 2.5rem;
+}
+.contact-icon-box {
+    width: 3rem;
+    height: 3rem;
+    border-radius: 1rem;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.contact-label {
+    display: block;
+    font-size: 10px;
+    font-weight: 900;
+    text-transform: uppercase;
+    color: #6b7280;
+    letter-spacing: 0.3em;
+    margin-bottom: 0.5rem;
+    margin-left: 0.25rem;
+}
+.contact-input {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 0.75rem;
+    padding: 1rem 1.25rem;
+    font-size: 14px;
+    color: #fff;
+    transition: all 0.3s ease;
+}
+.contact-input:focus {
+    outline: none;
+    border-color: rgba(34, 211, 238, 0.5);
+    background: rgba(255, 255, 255, 0.08);
+}
+.contact-submit-btn {
+    width: 100%;
+    background: #e5e7eb;
+    color: #000;
+    font-weight: 900;
+    padding: 1.25rem;
+    border-radius: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+.contact-submit-btn:hover {
+    background: #22d3ee;
+    transform: scale(1.02);
+}
+.contact-ghost-btn {
+    width: 100%;
+    background: rgba(168, 85, 247, 0.05);
+    border: 1px solid rgba(168, 85, 247, 0.4);
+    color: #9ca3af;
+    font-weight: 800;
+    padding: 1rem;
+    border-radius: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    text-transform: uppercase;
+    font-size: 10px;
+    letter-spacing: 0.15em;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+.contact-ghost-btn:hover {
+    background: rgba(168, 85, 247, 0.15);
+    border-color: #a855f7;
+    color: #fff;
+}
+
+/* ANIMATIONS */
+@keyframes marquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+.animate-marquee { animation: marquee 25s linear infinite; }
+.mask-fade { mask-image: linear-gradient(to right, transparent, black 15%, black 85%, transparent); }
+.neon-pulse { animation: pulse-glow 2s infinite ease-in-out; }
+@keyframes pulse-glow { 0%, 100% { opacity: 0.8; } 50% { opacity: 1; } }
